@@ -1,5 +1,6 @@
 ## Legal 
 
+* [Access Board ICT Refresh](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule)
 * [March 2017 Digital Accessibility Legal Update](http://www.lflegal.com/2017/03/update-csun17/)
 
 ## Definitions
