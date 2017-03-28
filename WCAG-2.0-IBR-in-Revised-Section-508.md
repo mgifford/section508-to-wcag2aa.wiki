@@ -1,4 +1,6 @@
-Citations to WCAG 2.0 in Section 508:
+##WCAG 2.0 Incorporation By Reference (IBR)##
+
+###Citations to WCAG 2.0 in Section 508:###
 
 - 508 Chapter 2
     - E205.4 Accessibility Standard (under E205 Electronic Content)
