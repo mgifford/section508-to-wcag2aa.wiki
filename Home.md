@@ -14,7 +14,7 @@ WCAG 2.0 is platform agnostic and is continually being refreshed to address new 
 * requiring that operating systems provide certain accessibility features;
 * clarifying that software and operating systems must inter-operate with assistive technology (such as screen magnification software and refresh-able braille displays);
 * addressing access for people with cognitive, language, and learning disabilities; and
-* harmonizing the requirements with international W3C standards & with European Commission ICT Standards.
+* harmonizing the requirements with international W3C standards & with European Commission ICT Standards (EN 301 549).
 
 Rehabilitation Act of 1973 includes other sections on accessibility that are worth noting:
     Sections 501 and 505: prohibits federal employers from discriminating against qualified individuals with disabilities.
