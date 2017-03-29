@@ -30,3 +30,8 @@ TITLE III bars discrimination in a wide range of **public accommodations**, incl
 Individuals with disabilities may file a complaint with an agency or start a lawsuit for noncompliance. It is based on individual action against individual agencies rather than any type of coordinated oversight & enforcement. 
 
 An increasing number of businesses are getting sued under the ADA. A corporation can be sued more than once for not meeting WCAG 2.0 AA compliance. 
+
+## Interesting elements
+
+### 405 Privacy
+    405.1 General. The same degree of privacy of input and output shall be provided to all individuals. When speech output required by 402.2 is enabled, the screen shall not blank automatically.
