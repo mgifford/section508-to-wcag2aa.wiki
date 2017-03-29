@@ -34,4 +34,5 @@ An increasing number of businesses are getting sued under the ADA. A corporation
 ## Interesting elements
 
 ### 405 Privacy
-    405.1 General. The same degree of privacy of input and output shall be provided to all individuals. When speech output required by 402.2 is enabled, the screen shall not blank automatically.
+    405.1 General. The same degree of privacy of input and output shall be provided to all individuals. 
+    When speech output required by 402.2 is enabled, the screen shall not blank automatically.
