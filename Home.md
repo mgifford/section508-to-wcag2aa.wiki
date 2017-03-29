@@ -6,7 +6,7 @@ This is one of the final bills President Obama put into motion on **January 18, 
 All USA federal departments, agencies and institutions that receive federal funding are required to be Section 508 Compliant (government agencies, government contractors, federal-funded nonprofits, public higher education institutions, public K-12 schools). Many states have also passed legislation requiring electronic and information technology accessibility. 
 
 ## Why
-WCAG 2.0 is platform agnostic and is continually being refreshed to address new technologies.
+WCAG 2.0 is platform agnostic and is continually being refreshed to address new technologies. It is a function-based approach that is future-compatible. 
 
 ## Refresh Highlights
 * WCAG 2.0 AA requirements for websites, as well as to non-web electronic documents & software;
